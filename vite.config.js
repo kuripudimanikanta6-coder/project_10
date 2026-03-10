@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react-swc'
-import tailwindcss from '@tailwindcss/vite'
-// https://vite.dev/config/
+import react from '@vitejs/plugin-react'
+
 export default defineConfig({
-  plugins: [react(), tailwindcss() ],
-  base: "/project10/"
-})
+  plugins: [react()],
+  base: '/project10_/'})
